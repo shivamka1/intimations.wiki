@@ -11,3 +11,6 @@ npm install
 
 ## Start Project
 `npm start`
+
+## Upgrade Expo
+`expo upgrade 37.0.0`
